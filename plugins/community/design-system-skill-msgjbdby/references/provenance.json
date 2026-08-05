@@ -1,0 +1,26 @@
+{
+  "candidateId": "dc8acc9e-5ab2-449f-9a67-e410ef0e953a",
+  "projectId": "brand-product-8d92b9",
+  "runId": "0967ade4-47f6-4431-b010-aac8e8d8e576",
+  "conversationId": "555af935-e705-4b20-8afd-b9e882d57fe0",
+  "provenance": {
+    "summary": "Detected from SKILL.md, context/extraction-notes.md after a successful run.",
+    "detectedAt": 1785931259545
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2342,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/extraction-notes.md",
+      "label": "context/extraction-notes.md",
+      "size": 1939,
+      "copied": true
+    }
+  ]
+}

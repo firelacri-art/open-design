@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "design-system-skill-msgjbdby",
+  "title": "Альфа-Дело Design System Skill",
+  "version": "0.1.0",
+  "description": "--- name: alfa-delo-design-system description: Design system for Альфа-Дело — AI operations director UI with red accent, tinted event cards, sidebar, and AI composer. Use for ops calendar / B2B AI-director product screen",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
